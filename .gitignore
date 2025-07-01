@@ -6,3 +6,4 @@ typings/
 
 # TypeScript cache
 *.tsbuildinfo
+config.bat
